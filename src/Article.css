@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Vesper+Libre:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; */
+}
+
+.left {
+    display: flex;
+    font-size: 1.5rem;
+    color: black;
+    font-weight: bold;
+    margin-left: 35px;
+}
+
+.left img {
+    width: 55px;
+    height: 55px;
+}
+
+.left div {
+    margin-top: 9px;
+    font-size: 25px;
+}
+
+nav {
+    font-family: 'Vesper Libre', serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+    /* border: 1px solid black; */
+}
+
+.right {
+    margin-right: 50px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0;
+    padding: 30px;
+    font-size: 19px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: darkgreen;
+    display: block;
+}
+
+nav ul li a:hover {
+    color: darkgreen;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.full-body {
+    height: calc(100vh - 70px);
+    overflow: scroll;
+}
+
+.research-container {
+    text-align: center;
+    margin-top: 5px;
+}
+
+.research {
+    color: grey;
+    font-size: 12px;
+}
+
+.heading-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.heading-container h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.info {
+    color: grey;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.text {
+    margin-top: 7px;
+}
+
+.share {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+    color: #2778ad;
+    cursor: pointer;
+}
+
+.share div {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 30px;
+    cursor: pointer;
+}
+
+.icons img {
+    height: 25px;
+    width: 25px;
+}
+
+.picture {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.picture img {
+    height: 60vh;
+    width: 190vh;
+}
+
+.conatiner {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.box {
+    color: grey;
+    height: 300px;
+    width: 550px;
+}

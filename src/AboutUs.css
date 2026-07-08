@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Vesper+Libre:wght@400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Vesper Libre', serif;
+    overflow-x: hidden; 
+}
+
+nav {
+    font-family: 'Vesper Libre', serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+    position: relative; 
+    z-index: 1000; 
+    width: 100%;
+}
+
+.left, .right, nav ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left {
+    font-size: 1.5rem;
+    color: black;
+    font-weight: bold;
+    margin-left: 35px;
+}
+
+.left img {
+    width: 55px;
+    height: 55px;
+}
+
+.left div {
+    margin-top: 9px;
+    font-size: 25px;
+}
+
+.right {
+    margin-right: 50px;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 30px;
+    font-size: 19px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: darkgreen;
+}
+
+nav ul li a:hover {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#image-container {
+    position: relative;
+    height: 60vh; 
+    overflow: hidden;
+}
+
+#image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#text-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+#text-overlay h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+#text-overlay p {
+    font-size: 18px;
+    text-align: justify;
+    margin: 20px;
+}
+
+.section {
+    background-color: rgb(240, 240, 227);
+    padding: 20px;
+}
+
+.heading {
+    color: darkgreen;
+    font-size: 38px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap; 
+}
+
+.box1, .box2, .box3 {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    margin: 10px; 
+}
+
+h3 {
+    padding: 10px 0;
+}
+
+p {
+    text-align: left;
+}

@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Vesper+Libre:wght@400;500;700;900&display=swap');
+
+/* Resetting default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Ensuring the body and html can scroll if content overflows */
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; /* Changed from default to auto to ensure scrolling is enabled */
+}
+
+.left {
+    display: flex;
+    font-size: 1.5rem;
+    color: black;
+    font-weight: bold;
+    margin-left: 35px;
+}
+
+.left img {
+    width: 55px;
+    height: 55px;
+}
+
+.left div {
+    margin-top: 9px;
+    font-size: 25px;
+}
+
+nav {
+    font-family: 'Vesper Libre', serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+}
+
+.right {
+    margin-right: 50px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0;
+    padding: 30px;
+    font-size: 19px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: darkgreen;
+    display: block;
+}
+
+nav ul li a:hover {
+    color: darkgreen;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.background {
+    background-color: rgb(235, 235, 218);
+    margin-top: -1%;
+}
+
+Section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    overflow: auto; /* Added overflow auto to ensure scrolling within section if needed */
+}
+
+.container1 .graph-content,
+.container2 .graph-content,
+.container3 .graph-content,
+.container4 .graph-content,
+.container5 .graph-content,
+.container6 .graph-content,
+.container7 .graph-content {
+    text-align: center;
+}
+
+.graph-description {
+    margin-top: 10px;
+}
+
+.container1,
+.container2,
+.container3,
+.container4,
+.container5,
+.container6,
+.container7 {
+    flex: 1;
+    margin: 10px;
+    text-align: center;
+    padding: 15px;
+}
+
+.container1 img,
+.container2 img,
+.container3 img,
+.container4 img,
+.container5 img,
+.container6 img,
+.container7 img {
+    width: 50%;
+    height: 50%;
+}
+
+.graph-text {
+    margin-top: 10px;
+}
+
+.info {
+    padding-bottom: 70px;
+}
+
+.Note {
+    font-weight: bold;
+    padding-left: 100px;
+    padding-top: 40px;
+}
+
+.para {
+    padding-left: 100px;
+}
+.heading{
+    margin-top: 10px;
+    font-size:20px;
+    color: black;
+
+}
